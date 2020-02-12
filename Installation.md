@@ -1,4 +1,3 @@
-# Installation
 The recommended way to install GoSell PHP SDK is through [Composer](https://getcomposer.org):
 
 ````composer require tap-payments/gosell-php-sdk````
