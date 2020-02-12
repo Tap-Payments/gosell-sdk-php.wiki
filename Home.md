@@ -1,7 +1,9 @@
 
-Official bindings to GoSell API. 
+Welcome to official bindings to GoSell API. 
 
 ![allpayments](https://websiteimages.b-cdn.net/allpayments.png)
+
+## SDK Status
 
 ![PHP from Packagist (specify version)](https://img.shields.io/packagist/php-v/tappayments/gosell)
 [![Latest Stable Version](https://poser.pugx.org/tappayments/gosell/v/stable)](https://packagist.org/packages/tappayments/gosell)
