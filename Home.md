@@ -1,4 +1,3 @@
-# GoSell PHP SDK
 
 Official bindings to GoSell API. 
 
