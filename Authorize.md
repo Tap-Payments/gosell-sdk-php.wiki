@@ -57,3 +57,52 @@ Retrieves the details of an authorize that has previously been created. Supply t
 ```
 GoSell\Authorize::void($authorize_retrieved->id);
 ```
+
+## Update an Authorize 
+
+Updates the specified authorize by setting the values of the parameters passed. Any parameters not provided will be left unchanged.
+
+This request accepts only the description, metadata and receipt arguments.
+
+```
+$authorize_updated = GoSell\Authorize::update($authorize_retrieved->id,[
+  "description"=> "Test",
+  "receipt"=> [
+    "email"=> false,
+    "sms"=> false
+  ],
+  "metadata"=> [
+    "udf2"=> "test update"
+  ]
+]);
+
+var_dump($authorize_updated);
+```
+
+## Void an Authorize
+
+Void the existing authorize by given authorize id
+
+```
+$authorize_void = GoSell\Authorize::void($authorize_retrieved->id);
+```
+
+## List all Authorize
+
+Returns a list of authorizes you’ve previously created. The authorizes are returned in sorted order, with the most recent authorizes appearing first.
+
+```
+$authorize_all = GoSell\Authorize::all([
+  "period"=> [
+    "date"=> [
+      "from"=> time() - (30 * 24 * 60 * 60),//last 30 days
+      "to"=> time() + (30 * 24 * 60 * 60)//next 30 days
+    ]
+  ],
+  "status"=> "",
+  "starting_after"=> "",
+  "limit"=> 25
+]);
+
+var_dump($authorize_all);
+```
