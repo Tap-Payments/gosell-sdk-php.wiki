@@ -1,3 +1,9 @@
+For using any SDK action, two steps are required.
+
+1. Add use `use TapPayments\GoSell;` to your script
+2. Set your secret key `GoSell::setSecretKey("sk_test_XKokBfNWv6FIYuTMg5sLPjhJ");`
+
+Below is a basic example of creating a charge.
 ```
 use TapPayments\GoSell;
 
