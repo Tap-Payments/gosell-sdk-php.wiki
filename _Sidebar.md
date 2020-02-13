@@ -3,3 +3,7 @@
 * [[ Installation ]]
 * [[ Manual Installation ]]
 * [[ Getting Started ]]
+* [[ Customers ]]
+* [[ Charges ]]
+* [[ Authorize ]]
+* [[ Refunds ]]
