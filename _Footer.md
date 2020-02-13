@@ -1,1 +1,1 @@
-[[ Home ]] | [[ Installation ]] | [[ Manual Installation ]] | [[ Getting Started ]] | [[ Customers ]] | [ GoSell PHP SDK](https://github.com/Tap-Payments/gosell-sdk-php)
+[[ Home ]] | [[ Installation ]] | [[ Manual Installation ]] | [[ Getting Started ]] | [[ Customers ]]  | [[ Charges ]] |  [[ Authorize ]]  | [[ Refunds ]] | [ GoSell PHP SDK](https://github.com/Tap-Payments/gosell-sdk-php)
