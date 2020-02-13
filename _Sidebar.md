@@ -1,2 +1,5 @@
 * [[ Home ]]
+* [[ Requirements ]]
 * [[ Installation ]]
+* [[ Manual Installation ]]
+* [[ Getting Started ]]
