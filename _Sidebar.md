@@ -3,6 +3,7 @@
 * [[ Installation ]]
 * [[ Manual Installation ]]
 * [[ Getting Started ]]
+* [[ Code Samples ]]
 * [[ Customers ]]
 * [[ Charges ]]
 * [[ Authorize ]]
